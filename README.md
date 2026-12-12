@@ -36,3 +36,10 @@ Simulation-based project using MATLAB/Simulink. Hardware implementation has not 
 ## Project Domain
 Renewable Energy Systems | Power Electronics | Solar PV Systems
 
+## Research Paper
+
+**Title:** Intelligent High-Gain DC–DC Converter
+with Hybrid MPPT for Grid-Integrated Solar PV Systems.
+
+[View IEEE Research Paper](IEEE_Research_Paper.pdf)
+
